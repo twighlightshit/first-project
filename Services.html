@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T.Anderson Services</title>
+    <link rel="stylesheet" href="./styleservices.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header id="home" class="site-header">
+        <div class="brand">
+            <img src="./photo/Screenshot_5.jpg" alt=""><h1>T.Anderson</h1>
+        </div>
+
+        <nav id="main-nav" class="site-nav" aria-label="Main navigation" aria-hidden="true">
+            <ul>
+                <li><a href="./Pinterest.html">Home</a></li>
+                <li><a href="./About.html">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="./Projects.html">Projects</a></li>
+                <li><a href="./Pinterest.html#touch">Contact</a></li>
+                <div class="burgerbrand">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+      </div>
+            </ul>
+        <div class="photo"><img src="https://static.wixstatic.com/media/88aac0_ce326710d21542229e624c3b6ed5dcd1~mv2.png/v1/fill/w_350,h_349,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/273ebb9f-a2a4-4f1d-9f03-a607259d11d8.png" alt=""></div>
+
+        </nav>
+
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="bar bar-top"></span>
+                <span class="bar bar-bottom"></span>
+        </button>
+</header>
+<main>
+    <h1>
+        Our Services
+    </h1>
+    <div class="top">
+        <div class="card">
+            <h1>Residential</h1>
+            <p>We specialize in providing high-quality</p>
+            <p>roofing solutions for residential</p>
+            <p>properties. Our team ensures precision</p>
+            <p>in every detail, using durable materials to</p>
+            <p>guarantee long-lasting results that</p>
+            <p>exceed expectations.</p>
+        </div>
+                <div class="card">
+            <h1>Commercial</h1>
+            <p>For commercial roofing projects, we</p>
+            <p>deliver professional services tailored to</p>
+            <p>meet the specific needs of businesses.</p>
+            <p>Our expertise and commitment to</p>
+            <p>excellence ensure top-notch results that</p>
+            <p>enhance the functionality and aesthetics</p>
+            <p>of commercial properties.</p>
+        </div>
+                <div class="card">
+            <h1>Repairs</h1>
+            <p>In need of roofing repairs? Our skilled</p>
+            <p>team is here to help. We offer efficient</p>
+            <p>and reliable repair services to address</p>
+            <p>any issues promptly, restoring the</p>
+            <p>integrity and safety of your roof.</p>
+
+        </div>
+    </div>
+    <div class="bot">
+                        <div class="card">
+            <h1>Maintenance</h1>
+            <p>Preventative maintenance is key to</p>
+            <p>extending the lifespan of your roof. We</p>
+            <p>provide customized maintenance plans</p>
+            <p>to keep your roof in optimal condition,</p>
+            <p>protecting your investment and ensuring</p>
+            <p>long-term durability.</p>
+
+        </div>
+                        <div class="card">
+            <h1>Inspections</h1>
+            <p>Regular roof inspections are essential for</p>
+            <p>identifying potential issues early on. Our</p>
+            <p>thorough inspection services help detect</p>
+            <p>any problems and allow us to provide</p>
+            <p>proactive solutions to maintain the</p>
+            <p>integrity of your roof.</p>
+
+        </div>
+                        <div class="card">
+            <h1>Emergency Services</h1>
+            <p>Facing a roofing emergency? Contact us</p>
+            <p>anytime for swift and reliable emergency</p>
+            <p>roofing services. Our team is ready to</p>
+            <p>respond promptly to your urgent needs,</p>
+            <p>ensuring the safety and security of your</p>
+            <p>property</p>
+        </div>
+    </div>
+</main>
+    <footer>
+<div class="bummer">
+    <img src="./photo/Screenshot_8.jpg" alt=""><h1>T.Anderson</h1>
+
+</div>
+<div class="jfk">
+    <div class="find">
+          <div class="info">
+        <p>123-456-67</p>
+        <p>info@mysite.com</p>
+        <p>500 Terry Francine St. San</p>
+        <p>Francisco. Ca 94158</p>
+      </div>
+            <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+      </div>
+</div>
+<div class="look">
+    <a href="">Privacy Policy</a>
+    <a href="">Accessibility Statement</a>
+    <p>© 2035 by T. Anderson. Powered and secured by <a style="text-decoration: underline;" href="">WWW</a></p>
+</div>
+</div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    (function(){
+        const header = document.querySelector('.site-header');
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.site-nav');
+        if(!burger || !nav || !header) return;
+
+        burger.addEventListener('click', function(){
+            const open = header.classList.toggle('nav-open');
+            burger.classList.toggle('active', open);
+            burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            nav.setAttribute('aria-hidden', open ? 'false' : 'true');
+        });
+        document.addEventListener('click', function(e){
+            if(!header.classList.contains('nav-open')) return;
+            if(header.contains(e.target)) return;
+            header.classList.remove('nav-open');
+            burger.classList.remove('active');
+            burger.setAttribute('aria-expanded', 'false');
+        });
+    })();
+</script>
+</body>
+</html>

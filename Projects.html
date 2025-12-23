@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T.Anderson Projects</title>
+    <link rel="stylesheet" href="./projectsstyle.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+     <header id="about" class="site-header">
+        <div class="brand">
+            <img src="./photo/Screenshot_5.jpg" alt=""><h1>T.Anderson</h1>
+        </div>
+
+        <nav id="main-nav" class="site-nav" aria-label="Main navigation" aria-hidden="true">
+            <ul>
+                <li><a href="./Pinterest.html">Home</a></li>
+                <li><a href="./About.html">About</a></li>
+                <li><a href="./Services.html">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="./Pinterest.html#touch">Contact</a></li>
+                <div class="burgerbrand">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+      </div>
+            </ul>
+        <div class="photo"><img src="https://static.wixstatic.com/media/88aac0_ce326710d21542229e624c3b6ed5dcd1~mv2.png/v1/fill/w_350,h_349,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/273ebb9f-a2a4-4f1d-9f03-a607259d11d8.png" alt=""></div>
+
+        </nav>
+
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="bar bar-top"></span>
+                <span class="bar bar-bottom"></span>
+        </button>
+</header>
+<div class="projects">
+    <h1>Our Roofing Projects</h1>
+<div class="resi">
+    <img src="https://static.wixstatic.com/media/88aac0_7ea2c1ede8564fdcad89ba97d137686f~mv2.png/v1/fill/w_684,h_631,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_7ea2c1ede8564fdcad89ba97d137686f~mv2.png" alt="">
+    <div class="info">
+    <h2>Residential</h2>
+    <h3>Quality Solutions</h3>
+    <p>Our residential roofing projects focus on delivering top-notch solutions tailored to meet the unique needs of homeowners. From roof installations to repairs, we ensure durable materials and exceptional workmanship to protect your home and loved ones.</p>
+    </div>
+</div>
+<div class="squsi">
+   
+    <div class="info">
+    <h2>Commercial</h2>
+    <h3>Professional Services</h3>
+    <p>In the commercial sector, we provide roofing services that prioritize safety, functionality, and longevity. Our team is equipped to handle large-scale projects with precision and expertise, delivering reliable roofing solutions for businesses and organizations.</p>
+    </div>
+     <img src="https://static.wixstatic.com/media/88aac0_6f7329b0317d4b0a9e1da0da6ffa1d4d~mv2.png/v1/fill/w_684,h_631,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_6f7329b0317d4b0a9e1da0da6ffa1d4d~mv2.png" alt="">
+</div>
+<div class="bella">
+    <img src="https://static.wixstatic.com/media/88aac0_5a3ee6f06f854962b75d485af7a1f66b~mv2.png/v1/fill/w_684,h_607,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_5a3ee6f06f854962b75d485af7a1f66b~mv2.png" alt="">
+    <div class="info">
+    <h2>Residential</h2>
+    <h3>Quality Solutions</h3>
+    <p>Our residential roofing projects focus on delivering top-notch solutions tailored to meet the unique needs of homeowners. From roof installations to repairs, we ensure durable materials and exceptional workmanship to protect your home and loved ones.</p>
+    </div>
+</div>
+</div>
+
+
+ <footer>
+<div class="bummer">
+    <img src="./photo/Screenshot_8.jpg" alt=""><h1>T.Anderson</h1>
+
+</div>
+<div class="jfk">
+    <div class="find">
+          <div class="info">
+        <p>123-456-67</p>
+        <p>info@mysite.com</p>
+        <p>500 Terry Francine St. San</p>
+        <p>Francisco. Ca 94158</p>
+      </div>
+            <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+      </div>
+</div>
+<div class="look">
+    <a href="">Privacy Policy</a>
+    <a href="">Accessibility Statement</a>
+    <p>© 2035 by T. Anderson. Powered and secured by <a style="text-decoration: underline;" href="">WWW</a></p>
+</div>
+</div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    (function(){
+        const header = document.querySelector('.site-header');
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.site-nav');
+        if(!burger || !nav || !header) return;
+
+        burger.addEventListener('click', function(){
+            const open = header.classList.toggle('nav-open');
+            burger.classList.toggle('active', open);
+            burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            nav.setAttribute('aria-hidden', open ? 'false' : 'true');
+        });
+        document.addEventListener('click', function(e){
+            if(!header.classList.contains('nav-open')) return;
+            if(header.contains(e.target)) return;
+            header.classList.remove('nav-open');
+            burger.classList.remove('active');
+            burger.setAttribute('aria-expanded', 'false');
+        });
+    })();
+</script>
+</body>
+</html>

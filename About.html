@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T.Anderson About</title>
+    <link rel="stylesheet" href="./styleabout.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <header id="about" class="site-header">
+        <div class="brand">
+            <img src="./photo/Screenshot_5.jpg" alt=""><h1>T.Anderson</h1>
+        </div>
+
+        <nav id="main-nav" class="site-nav" aria-label="Main navigation" aria-hidden="true">
+            <ul>
+                <li><a href="./Pinterest.html">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="./Services.html">Services</a></li>
+                <li><a href="./Projects.html">Projects</a></li>
+                <li><a href="./Pinterest.html#touch">Contact</a></li>
+                <div class="burgerbrand">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+      </div>
+            </ul>
+        <div class="photo"><img src="https://static.wixstatic.com/media/88aac0_ce326710d21542229e624c3b6ed5dcd1~mv2.png/v1/fill/w_350,h_349,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/273ebb9f-a2a4-4f1d-9f03-a607259d11d8.png" alt=""></div>
+
+        </nav>
+
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+                <span class="bar bar-top"></span>
+                <span class="bar bar-bottom"></span>
+        </button>
+</header>
+<main>
+<div class="roof">
+<h1>The Roofing Experts</h1>
+<p>Our Story</p>
+</div>
+<div class="story">
+<p>T. Anderson is a trusted roofing contracting firm specializing in residential and commercial roofing solutions. With a focus on quality workmanship, attention to detail, and durable materials, our experienced team delivers exceptional results. We take pride in providing top-notch services to meet our clients' roofing needs effectively and efficiently.
+</p>
+<p>Our commitment to excellence drives us to go above and beyond for every project. From roof installations to repairs, we ensure that each job is completed with the highest standards of craftsmanship and professionalism.</p>
+</div>
+</main>
+ <div class="services">
+    <div class="line"></div>
+   <h1>Team</h1>
+   <p>Meet Our Experts</p>
+   <div class="cards">
+    <div class="card">
+        <img src="https://static.wixstatic.com/media/88aac0_4073d5bc5fec4f89865eca8a7e5d2d40~mv2.png/v1/fill/w_306,h_400,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_9c1f27797c8a412d89808264ade04086~mv2.png" alt="">
+        <h2>John Smith</h2>
+        <p>Project Manager</p>
+    </div>
+        <div class="card">
+        <img src="https://static.wixstatic.com/media/88aac0_46740b657eea4c1ab213f9f3afa241fb~mv2.png/v1/fill/w_305,h_400,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_a3b9d333fd514ea6beffc4a9d71dcd32~mv2.png" alt="">
+        <h2>David Kim</h2>
+        <p>Lead Roofer</p>
+    </div>
+        <div class="card">
+        <img src="https://static.wixstatic.com/media/88aac0_543650be789b42889846df6e3fa7c266~mv2.png/v1/fill/w_306,h_400,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/88aac0_a92f97ec93d4428eb5eb443b908aac48~mv2.png" alt="">
+        <h2>Emily Rodriguez</h2>
+        <p>Quality Inspector</p>
+    </div>
+   </div>
+</div>
+    <footer>
+<div class="bummer">
+    <img src="./photo/Screenshot_8.jpg" alt=""><h1>T.Anderson</h1>
+
+</div>
+<div class="jfk">
+    <div class="find">
+          <div class="info">
+        <p>123-456-67</p>
+        <p>info@mysite.com</p>
+        <p>500 Terry Francine St. San</p>
+        <p>Francisco. Ca 94158</p>
+      </div>
+            <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+      </div>
+</div>
+<div class="look">
+    <a href="">Privacy Policy</a>
+    <a href="">Accessibility Statement</a>
+    <p>© 2035 by T. Anderson. Powered and secured by <a style="text-decoration: underline;" href="">WWW</a></p>
+</div>
+</div>
+</footer>
+
+
+<script>
+    (function(){
+        const header = document.querySelector('.site-header');
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.site-nav');
+        if(!burger || !nav || !header) return;
+
+        burger.addEventListener('click', function(){
+            const open = header.classList.toggle('nav-open');
+            burger.classList.toggle('active', open);
+            burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+            nav.setAttribute('aria-hidden', open ? 'false' : 'true');
+        });
+        document.addEventListener('click', function(e){
+            if(!header.classList.contains('nav-open')) return;
+            if(header.contains(e.target)) return;
+            header.classList.remove('nav-open');
+            burger.classList.remove('active');
+            burger.setAttribute('aria-expanded', 'false');
+        });
+    })();
+</script>
+
+</body>
+</html>
